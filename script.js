@@ -9,33 +9,33 @@ const translations = {
         "nav.proyectos": "Proyectos",
         "nav.contacto":  "Contacto",
 
-        "hero.sub":           "Portfolio · Desarrollador DAM",
+        "hero.sub":           "Portfolio · Desarrollador Full Stack Junior",
         "hero.greeting":      "Hola, soy",
-        "hero.desc":          "Desarrollador de aplicaciones multiplataforma con enfoque en interfaces limpias, código claro y soluciones digitales modernas.",
+        "hero.desc":          "Desarrollo aplicaciones web y móviles, del backend a la interfaz, con Next.js, React, TypeScript, Flutter, Python/FastAPI y PostgreSQL.",
         "hero.btn_projects":  "Ver proyectos",
         "hero.btn_contact":   "Contactar",
         "hero.btn_cv":        "Ver CV",
-        "hero.stat_exp":      "Años exp.",
+        "hero.stat_exp":      "Usuarios en Google Play",
         "hero.stat_projects": "Proyectos",
         "hero.stat_tech":     "Tecnologías",
 
         "services.title":        "Servicios",
-        "services.subtitle":     "Lo que puedo ofrecerte para tu proyecto digital",
+        "services.subtitle":     "Lo que puedo aportar a tu equipo",
         "services.web.title":    "Desarrollo Web",
-        "services.web.desc":     "Creación de sitios web modernos, responsivos y optimizados con las últimas tecnologías.",
+        "services.web.desc":     "Aplicaciones web con Next.js, React y TypeScript: pantallas de datos, filtros, mapas y diseño responsive.",
         "services.mobile.title": "Aplicaciones Móviles",
-        "services.mobile.desc":  "Desarrollo de apps nativas y cross-platform para Android e iOS.",
-        "services.ui.title":     "Diseño UI/UX",
-        "services.ui.desc":      "Diseño de interfaces atractivas y experiencia de usuario optimizados.",
+        "services.mobile.desc":  "Apps con Flutter y React Native, con código nativo en Kotlin cuando hace falta. Una de ellas, publicada en Google Play.",
+        "services.ui.title":     "APIs y Backend",
+        "services.ui.desc":      "APIs REST con Python y FastAPI: autenticación, control de acceso por roles (RBAC) y despliegue con Docker.",
         "services.db.title":     "Base de Datos",
-        "services.db.desc":      "Diseño y gestión de bases de datos eficientes, optimizadas y seguras.",
+        "services.db.desc":      "Modelado de bases de datos relacionales con PostgreSQL, PostGIS y MySQL.",
 
         "about.title": "Sobre mí",
-        "about.p1":    "Soy <strong>Anis Ben Ayed</strong>, desarrollador de aplicaciones multiplataforma con un enfoque en interfaces limpias, estructuras ordenadas y soluciones digitales modernas.",
-        "about.p2":    "Me gusta crear proyectos funcionales, rápidos y visualmente agradables utilizando tecnologías actuales del entorno DAM como Java, SQL, JavaScript y diseño de interfaces.",
-        "about.p3":    "Actualmente estudio en Madrid y sigo mejorando cada día mis conocimientos en desarrollo de software y diseño UI/UX.",
-        "about.f1":    "Aprendizaje continuo",
-        "about.f2":    "Código limpio",
+        "about.p1":    "Soy <strong>Anis Ben Ayed</strong>, desarrollador Full Stack Junior en Madrid. Me gusta que lo que programo acabe en manos de gente real.",
+        "about.p2":    "He publicado <strong>Ayah Scan</strong> en Google Play (50 usuarios en su primer mes, sin publicidad) y, en mis prácticas en IRG Enterprises, trabajé en <strong>Homtec</strong>, un CRM inmobiliario en producción, con Next.js, TypeScript, FastAPI y PostgreSQL.",
+        "about.p3":    "Soy Técnico Superior en DAM y licenciado en Finanzas. Busco mi primer puesto como desarrollador junior: backend, frontend o full stack, en web o en móvil.",
+        "about.f1":    "Proyectos en producción",
+        "about.f2":    "Git y code review",
         "about.f3":    "Trabajo en equipo",
 
         "skills.subtitle": "Tecnologías y herramientas con las que trabajo",
@@ -46,8 +46,12 @@ const translations = {
         "projects.more":     "Ver más",
         "projects.p1.title": "Juego de Damas",
         "projects.p1.desc":  "Aplicación móvil con lógica de movimientos, diseño de tablero y validación de jugadas.",
-        "projects.p2.title": "TFG — App Web con Chatbot IA",
-        "projects.p2.desc":  "Proyecto Final de Grado: aplicación web responsive con chatbot inteligente integrado mediante la API de Gemini (Google AI).",
+        "projects.p2.title": "GameXStore — TFG con asistente de IA",
+        "projects.p2.desc":  "Proyecto Final de Grado: tienda online con un asistente de Gemini que consulta la base de datos real en cada pregunta. Tres niveles para que el cliente nunca se quede sin respuesta: respuestas en el navegador, backend FastAPI + Gemini y un mensaje alternativo.",
+        "projects.p7.title": "Ayah Scan — publicada en Google Play",
+        "projects.p7.desc":  "App que escucha una recitación del Corán e identifica la sura y el versículo en unos 8 segundos, entre los 6.236 versículos. Reconocimiento de voz en el propio móvil (el audio no sale del teléfono) y API en FastAPI que encuentra el versículo con búsqueda aproximada. 50 usuarios en su primer mes, sin publicidad.",
+        "projects.p8.title": "Homtec — CRM inmobiliario (prácticas)",
+        "projects.p8.desc":  "Plataforma en producción (web, app Android y API REST) en IRG Enterprises. API REST independiente para web y móvil, autenticación, base de datos PostgreSQL de 17 tablas, mapas con geocodificación y control de acceso por roles (RBAC). Código privado de la empresa.",
         "projects.p3.title": "Formulario ANIS_GYM",
         "projects.p3.desc":  "Formulario profesional con validación en tiempo real y diseño responsive.",
         "projects.p4.title": "Tickets SQL",
@@ -58,28 +62,29 @@ const translations = {
         "projects.p6.desc":  "Prototipo web de marca de mobiliario de lujo en el barrio de Salamanca, Madrid.",
 
         "contact.title":           "Contacto",
-        "contact.subtitle":        "¿Tienes un proyecto en mente? Hablemos",
+        "contact.subtitle":        "¿Tienes una vacante o un proyecto? Hablemos",
         "contact.form.title":      "Envíame un mensaje",
         "contact.form.name":       "Nombre",
         "contact.form.name_ph":    "Tu nombre",
         "contact.form.phone":      "Teléfono",
         "contact.form.subject":    "Asunto",
         "contact.form.select":     "Selecciona...",
+        "contact.form.opt0":       "Oferta de empleo",
         "contact.form.opt1":       "Proyecto web",
         "contact.form.opt2":       "Aplicación móvil",
         "contact.form.opt3":       "Colaboración",
         "contact.form.message":    "Mensaje",
         "contact.form.message_ph": "Cuéntame sobre tu proyecto...",
         "contact.form.privacy":    "Acepto la política de privacidad",
-        "contact.form.success":    "¡Mensaje enviado correctamente!",
+        "contact.form.success":    "Se ha abierto tu programa de correo con el mensaje listo. Solo falta pulsar Enviar.",
         "contact.form.send":       "Enviar mensaje",
         "contact.other.title":     "Otros medios",
         "contact.other.subtitle":  "También puedes contactarme por estos canales:",
 
         "footer.tagline": "Portafolio de Desarrollo",
-        "footer.copy":    "© 2025 — Todos los derechos reservados",
+        "footer.copy":    "© 2026 — Todos los derechos reservados",
 
-        "typed.strings": ["Desarrollador DAM", "Creador Web", "Diseñador UI/UX", "Programador"],
+        "typed.strings": ["Desarrollador Full Stack", "Backend y Frontend", "Web y Móvil", "Creador de Ayah Scan"],
 
         "err.nombre":     "El nombre es obligatorio.",
         "err.email":      "El email es obligatorio.",
@@ -97,33 +102,33 @@ const translations = {
         "nav.proyectos": "Projects",
         "nav.contacto":  "Contact",
 
-        "hero.sub":           "Portfolio · DAM Developer",
+        "hero.sub":           "Portfolio · Junior Full Stack Developer",
         "hero.greeting":      "Hi, I'm",
-        "hero.desc":          "Multiplatform application developer focused on clean interfaces, clear code and modern digital solutions.",
+        "hero.desc":          "I build web and mobile applications, from the backend to the interface, with Next.js, React, TypeScript, Flutter, Python/FastAPI and PostgreSQL.",
         "hero.btn_projects":  "View projects",
         "hero.btn_contact":   "Contact me",
         "hero.btn_cv":        "View CV",
-        "hero.stat_exp":      "Years exp.",
+        "hero.stat_exp":      "Users on Google Play",
         "hero.stat_projects": "Projects",
         "hero.stat_tech":     "Technologies",
 
         "services.title":        "Services",
-        "services.subtitle":     "What I can offer you for your digital project",
+        "services.subtitle":     "What I can bring to your team",
         "services.web.title":    "Web Development",
-        "services.web.desc":     "Creation of modern, responsive and optimized websites using the latest technologies.",
+        "services.web.desc":     "Web apps with Next.js, React and TypeScript: data screens, filters, maps and responsive design.",
         "services.mobile.title": "Mobile Applications",
-        "services.mobile.desc":  "Native and cross-platform app development for Android and iOS.",
-        "services.ui.title":     "UI/UX Design",
-        "services.ui.desc":      "Design of attractive interfaces and optimized user experiences.",
+        "services.mobile.desc":  "Apps with Flutter and React Native, with native Kotlin code when needed. One of them is live on Google Play.",
+        "services.ui.title":     "APIs & Backend",
+        "services.ui.desc":      "REST APIs with Python and FastAPI: authentication, role-based access control (RBAC) and Docker deployment.",
         "services.db.title":     "Database",
-        "services.db.desc":      "Design and management of efficient, optimized and secure databases.",
+        "services.db.desc":      "Relational database modeling with PostgreSQL, PostGIS and MySQL.",
 
         "about.title": "About me",
-        "about.p1":    "I am <strong>Anis Ben Ayed</strong>, a multiplatform application developer with a focus on clean interfaces, organized structures and modern digital solutions.",
-        "about.p2":    "I enjoy building functional, fast and visually appealing projects using current DAM technologies such as Java, SQL, JavaScript and interface design.",
-        "about.p3":    "I am currently studying in Madrid and improving my knowledge every day in software development and UI/UX design.",
-        "about.f1":    "Continuous learning",
-        "about.f2":    "Clean code",
+        "about.p1":    "I am <strong>Anis Ben Ayed</strong>, a Junior Full Stack Developer in Madrid. I like it when the code I write ends up in real people's hands.",
+        "about.p2":    "I published <strong>Ayah Scan</strong> on Google Play (50 users in its first month, no ads) and, during my internship at IRG Enterprises, I worked on <strong>Homtec</strong>, a real estate CRM in production, with Next.js, TypeScript, FastAPI and PostgreSQL.",
+        "about.p3":    "I hold a Higher Technician degree in DAM and a bachelor's in Finance. I'm looking for my first junior developer role: backend, frontend or full stack, on web or mobile.",
+        "about.f1":    "Projects in production",
+        "about.f2":    "Git & code review",
         "about.f3":    "Teamwork",
 
         "skills.subtitle": "Technologies and tools I work with",
@@ -134,8 +139,12 @@ const translations = {
         "projects.more":     "See more",
         "projects.p1.title": "Checkers Game",
         "projects.p1.desc":  "Mobile application with movement logic, board design and move validation.",
-        "projects.p2.title": "TFG — Web App with AI Chatbot",
-        "projects.p2.desc":  "Final Degree Project: responsive web application with an intelligent chatbot powered by the Gemini API (Google AI).",
+        "projects.p2.title": "GameXStore — Final project with an AI assistant",
+        "projects.p2.desc":  "Final Degree Project: an online store with a Gemini assistant that reads the real database on every question. Three levels so customers always get an answer: in-browser replies, a FastAPI + Gemini backend and a fallback message.",
+        "projects.p7.title": "Ayah Scan — live on Google Play",
+        "projects.p7.desc":  "An app that listens to a Quran recitation and identifies the surah and verse in about 8 seconds, out of 6,236 verses. On-device speech recognition (audio never leaves the phone) and a FastAPI backend that finds the verse with fuzzy search. 50 users in its first month, with no ads.",
+        "projects.p8.title": "Homtec — Real estate CRM (internship)",
+        "projects.p8.desc":  "A platform in production (web, Android app and REST API) at IRG Enterprises. Standalone REST API for web and mobile, authentication, a 17-table PostgreSQL database, maps with geocoding and role-based access control (RBAC). Company code is private.",
         "projects.p3.title": "ANIS_GYM Form",
         "projects.p3.desc":  "Professional form with real-time validation and responsive design.",
         "projects.p4.title": "Tickets SQL",
@@ -146,28 +155,29 @@ const translations = {
         "projects.p6.desc":  "Web prototype for a luxury furniture brand in the Salamanca district of Madrid.",
 
         "contact.title":           "Contact",
-        "contact.subtitle":        "Have a project in mind? Let's talk",
+        "contact.subtitle":        "Have a job opening or a project? Let's talk",
         "contact.form.title":      "Send me a message",
         "contact.form.name":       "Name",
         "contact.form.name_ph":    "Your name",
         "contact.form.phone":      "Phone",
         "contact.form.subject":    "Subject",
         "contact.form.select":     "Select...",
+        "contact.form.opt0":       "Job offer",
         "contact.form.opt1":       "Web project",
         "contact.form.opt2":       "Mobile application",
         "contact.form.opt3":       "Collaboration",
         "contact.form.message":    "Message",
         "contact.form.message_ph": "Tell me about your project...",
         "contact.form.privacy":    "I accept the privacy policy",
-        "contact.form.success":    "Message sent successfully!",
+        "contact.form.success":    "Your email app has opened with the message ready. Just press Send.",
         "contact.form.send":       "Send message",
         "contact.other.title":     "Other channels",
         "contact.other.subtitle":  "You can also reach me through:",
 
         "footer.tagline": "Development Portfolio",
-        "footer.copy":    "© 2025 — All rights reserved",
+        "footer.copy":    "© 2026 — All rights reserved",
 
-        "typed.strings": ["DAM Developer", "Web Creator", "UI/UX Designer", "Programmer"],
+        "typed.strings": ["Full Stack Developer", "Backend & Frontend", "Web & Mobile", "Creator of Ayah Scan"],
 
         "err.nombre":     "Name is required.",
         "err.email":      "Email is required.",
@@ -225,8 +235,8 @@ function applyTranslations(lang) {
 
     document.documentElement.setAttribute('lang', lang);
     document.title = lang === 'en'
-        ? 'Portfolio – ANIS BEN AYED | DAM Developer'
-        : 'Portfolio – ANIS BEN AYED | Desarrollador DAM';
+        ? 'Portfolio – ANIS BEN AYED | Junior Full Stack Developer'
+        : 'Portfolio – ANIS BEN AYED | Desarrollador Full Stack Junior';
 
     if (typedInstance) typedInstance.destroy();
     typedInstance = new Typed('.typed-text', {
@@ -353,6 +363,12 @@ form.addEventListener("submit", (e) => {
     if (!privacidad) { errorPrivacidad.textContent = t["err.privacidad"]; hayError = true; }
 
     if (hayError) return;
+
+    // No hay backend: se abre el correo del visitante con el mensaje ya escrito.
+    const subject = `[Portfolio] ${asunto} — ${nombre}`;
+    const body = `${mensaje}\n\n${nombre}\n${email}${telefono ? "\n" + telefono : ""}`;
+    window.location.href = `mailto:anisbenayed69@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
     msgOk.classList.remove("hidden");
     form.reset();
 });
